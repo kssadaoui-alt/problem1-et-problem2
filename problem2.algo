@@ -1,0 +1,44 @@
+Procédure dot_product(v1, v2, n, ps)   // ps est passé par référence
+    ps ← 0
+    Pour i ← 1 à n faire
+        ps ← ps + v1[i] * v2[i]
+    FinPour
+FinProcédure
+
+Algorithme ORTHOGONAL_PAIRS(k)
+
+    Pour t ← 1 à k faire
+        
+        Lire n
+        Déclarer v1[1..n], v2[1..n]
+
+        // Remplir v1
+        Pour i ← 1 à n faire
+            Lire v1[i]
+        FinPour
+
+        // Remplir v2
+        Pour i ← 1 à n faire
+            Lire v2[i]
+        FinPour
+
+        // Calcul du produit scalaire
+        Appeler dot_product(v1, v2, n, ps)
+
+        // Vérification
+        Si ps = 0 alors
+            Afficher "Orthogonaux"
+        Sinon
+            Afficher "Non orthogonaux"
+        FinSi
+
+    FinPour
+
+FinAlgorithme
+Fonction dot_product(v1, v2, n)
+    ps ← 0
+    Pour i ← 1 à n faire
+        ps ← ps + v1[i] * v2[i]
+    FinPour
+    Retourner ps
+FinFonction

@@ -1,0 +1,33 @@
+Algorithme SUM_DISTINCT(A, n, B, m)
+    sum ← 0
+
+    // Ajouter les éléments de A non présents dans B
+    Pour i ← 1 à n faire
+        found ← faux
+        Pour j ← 1 à m faire
+            Si A[i] = B[j] alors
+                found ← vrai
+            FinSi
+        FinPour
+
+        Si found = faux alors
+            sum ← sum + A[i]
+        FinSi
+    FinPour
+
+    // Ajouter les éléments de B non présents dans A
+    Pour i ← 1 à m faire
+        found ← faux
+        Pour j ← 1 à n faire
+            Si B[i] = A[j] alors
+                found ← vrai
+            FinSi
+        FinPour
+
+        Si found = faux alors
+            sum ← sum + B[i]
+        FinSi
+    FinPour
+
+    Afficher sum
+FinAlgorithme
